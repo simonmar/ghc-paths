@@ -22,8 +22,8 @@ tested-with:
 custom-setup
         setup-depends:
             base        >= 4.18 && < 5
-          , Cabal       >= 3.16
-          , Cabal-hooks >= 3.16
+          , Cabal       >= 3.16 && < 3.19
+          , Cabal-hooks >= 3.16 && < 3.19
           , directory
           , process
 
