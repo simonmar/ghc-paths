@@ -22,10 +22,11 @@ tested-with:
 custom-setup
         setup-depends:
             base        >= 4.18 && < 5
-          , Cabal       >= 3.16 && < 3.19
-          , Cabal-hooks >= 3.16 && < 3.19
+          , Cabal       >= 3.16 && < 3.20
+          , Cabal-hooks >= 3.16 && < 3.20
           , directory
           , process
+          , text
 
 library
         build-depends: base >= 3 && < 5
